@@ -40,6 +40,12 @@ patch=1,EE,00525CE8,word,c2cbc28f
 //patch=1,EE,00487608,double,7465646172677075
 //patch=1,EE,00487610,double,0000000000747365
 
+[Show all presets in Car Select]
+author=xan1242
+comment=Shows all cars in Car Select.
+patch=1,EE,20253E58,word,00000000
+patch=1,EE,204D5FF4,word,1000000E
+
 [Skip demo bootflow]
 author=xan1242
 patch=1,EE,0024C754,word,00000000
@@ -85,6 +91,10 @@ patch=1,EE,002272D4,word,3C058A00
 patch=1,EE,002272D8,word,3C06E8E2
 patch=1,EE,002272E0,word,34A56328
 patch=1,EE,002272E4,word,34C64508
+
+[Widescreen]
+author=xan1242
+patch=1,EE,20A9AEA4,word,00000001
 
 [Sort of get Quick Races to work]
 author=xan1242
